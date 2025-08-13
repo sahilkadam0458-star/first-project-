@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Propelled</title>
+  <style>
+    /* Reset margin and padding */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    /* Navbar styling */
+    .navbar {
+      height: 80px;
+      background-color: #2a7dd1;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: fixed;
+      width: 100%;
+      top: 0;
+      left: 0;
+      z-index: 999;
+       background-color: transparent;
+       color: rgb(18, 18, 221);
+       opacity: 0.5;  
+    }
+
+    .navbar .brand {
+      font-size: 24px;
+      font-weight: bold;
+      color: rgb(18, 18, 221);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .navbar ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+
+    .navbar ul li a {
+      color: white;
+      text-decoration: none;
+      font-size: 16px;
+      transition: color 0.3s;
+      color: rgb(18, 18, 221);
+    }
+
+    .navbar ul li a:hover {
+      color: #070101;
+    }
+
+    /* Search button */
+    .search_btn {
+      padding: 8px 16px;
+      background-color: white;
+      border: none;
+      border-radius: 5px;
+      color: #2a7dd1;
+      font-size: 14px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    .search_btn:hover {
+      background-color: #e6e6e6;
+    }
+
+    /* Main content styling */
+    .main_container {
+      padding-top: 100px; /* Add space below the fixed navbar */
+    }
+
+    .para {
+      height: 500px;
+      width: 100%;
+      background-color: aquamarine;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <div class="navbar">
+    <div class="brand">
+      Propelled
+      <img src="https://static.vecteezy.com/system/resources/previews/013/827/458/original/3d-arrow-icon-on-transparent-background-3d-style-arrow-icon-for-your-web-site-design-logo-app-ui-arrow-indicated-the-direction-symbol-curved-arrow-sign-free-png.png" alt="arrow" height="50px" width="50px">
+    </div>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Products</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+    <button class="search_btn">Search</button>
+  </div>
+
+  <!-- Main Content -->
+  <div class="main_container">
+    <div class="para">
+      <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Nulla?</p>
+    </div>
+  </div>
+</body>
+</html>
